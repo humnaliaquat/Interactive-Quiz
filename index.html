@@ -3,8 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Quiz</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&family=Poppins:wght@400;600&family=Nunito:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <title>EduQuiz</title>
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <div class="itemsInNav">
+          <a href="/" class="logo">EduQuiz</a>
+          <button id="theme-toggle" class="theme-btn">
+            <i data-lucide="moon"></i>
+          </button>
+        </div>
+      </nav>
+      <main class="main-container">
+        <div class="content">
+          <div class="main-content">
+            <div class="progress-container">
+              <div id="progress-bar"></div>
+            </div>
+            <p id="progress-text">Question 1 of 5</p>
+
+            <h2 id="question" class="question">
+              Question text will appear here Question text will appear here
+              Question text will appear here
+            </h2>
+            <p class="normal">Select only one correct answer</p>
+            <ul id="options" class="options">
+              <li class="option">two</li>
+              <li class="option selected">two</li>
+              <li class="option">two</li>
+              <li class="option">two</li>
+            </ul>
+            <div class="btns">
+              <button id="next-btn" class="nextBtn">Previous</button>
+              <button id="next-btn" class="nextBtn">Next</button>
+            </div>
+          </div>
+        </div>
+        <div class="result"></div>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
 </html>
