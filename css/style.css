@@ -214,3 +214,57 @@ body.dark-mode .option.selected{
   align-items: center;
   gap: 5px;
 }
+/* For tablets and smaller screens */
+@media (max-width: 768px) {
+  .itemsInNav {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .itemsInNav a {
+    font-size: 1.1rem;
+  }
+
+  .content {
+    padding: 15px;
+    min-height: auto;
+  }
+
+  .btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .nextBtn,
+  .PreviousBtn {
+    width: 90%;
+  }
+
+  .options {
+    padding: 20px;
+  }
+}
+
+/* For small mobile screens */
+@media (max-width: 480px) {
+  .question {
+    font-size: 1rem;
+  }
+
+  .itemsInNav a {
+    font-size: 1rem;
+  }
+
+  .theme-btn {
+    font-size: 0.9rem;
+  }
+
+  .progress-container {
+    max-width: 100%;
+  }
+}
