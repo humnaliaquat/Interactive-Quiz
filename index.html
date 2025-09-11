@@ -28,8 +28,7 @@
             <div class="progress-container">
               <div id="progress-bar"></div>
             </div>
-            <p id="progress-text">Question 1 of 5</p>
-
+            <div><p id="progress-text" class="progress-text">Question</p></div>
             <h2 id="question" class="question">
               Question text will appear here Question text will appear here
               Question text will appear here
@@ -42,14 +41,15 @@
               <li class="option">two</li>
             </ul>
             <div class="btns">
-              <button id="next-btn" class="nextBtn">Previous</button>
+              <button id="next-btn" class="PreviousBtn">Previous</button>
               <button id="next-btn" class="nextBtn">Next</button>
             </div>
           </div>
         </div>
-        <div class="result"></div>
+        <div id="result" class="result" style="display: none"></div>
       </main>
     </div>
     <script src="js/main.js"></script>
+    <script src="js/ui.js"></script>
   </body>
 </html>
