@@ -20,30 +20,20 @@ The **Interactive Quiz App** is a web-based application built using **pure JavaS
 quiz-app/
 │
 ├── index.html             # Main quiz page
-├── results.html           # Results page
 ├── README.md              # Project documentation
 │
 ├── css/
 │   ├── style.css          # Main stylesheet
-│   ├── components.css     # Buttons, cards, modals
-│   └── responsive.css     # Media queries
 │
 ├── js/
 │   ├── main.js            # App initialization & event listeners
-│   ├── quiz.js            # Quiz logic & score calculation
 │   ├── ui.js              # DOM manipulation functions
-│   ├── storage.js         # localStorage functions
-│   └── utils.js           # Helper functions (shuffle, timer)
 │
 ├── assets/
-│   ├── images/            # Icons, illustrations
-│   └── fonts/             # Optional fonts
+│   ├── images/            # 
 │
 ├── data/
 │   └── questions.json     # JSON file containing quiz questions
-│
-└── lib/
-    └── moment.min.js      # Optional library for timers
 ```
 
 ---
